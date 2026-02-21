@@ -1,0 +1,13 @@
+agno
+openai
+groq
+python-dotenv
+duckduckgo-search
+lancedb
+pandas
+tantivy
+streamlit
+yfinance
+pypdf
+
+
